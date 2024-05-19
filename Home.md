@@ -1,22 +1,34 @@
 Welcome to the OMRChecker wiki!
+
 <!-- Only intro here -->
 
 Click on one of the pages to get started.
 
-[User Guide](./User-Guide)
+## v2 documentation (latest)
 
-[About Templates](./About-Templates)
+<ol>
+<li> <a href="https://github.com/Udayraj123/OMRChecker/wiki/%5Bv1%5D-User-Guide">User Guide</a></li> 
+<li> <a href="https://github.com/Udayraj123/OMRChecker/wiki/%5Bv1%5D-About-Templates">About Templates</a> </li>
+<li> <a href="https://github.com/Udayraj123/OMRChecker/wiki/%5Bv1%5D-Rich-Visuals">Rich Visuals</a> </li>
+<li> <a href="https://github.com/Udayraj123/OMRChecker/wiki/%5Bv1%5D-Diagrams">Diagrams</a> </li>
+</ol>
 
-[Rich Visuals](./Rich-Visuals)
+## v1 documentation
 
-[For Contributors](./For-Contributors)
+<ol>
+<li><a href="https://github.com/Udayraj123/OMRChecker/wiki/%5Bv1%5D-User-Guide">User Guide</a></li> 
+<li> <a href="https://github.com/Udayraj123/OMRChecker/wiki/%5Bv1%5D-About-Templates">About Templates</a> </li>
+<li> <a href="https://github.com/Udayraj123/OMRChecker/wiki/%5Bv1%5D-Rich-Visuals">Rich Visuals</a> </li>
+<li> <a href="https://github.com/Udayraj123/OMRChecker/wiki/%5Bv1%5D-Diagrams">Diagrams</a> </li>
+</ol>
 
-[TODOs](./TODOs)
+## Others
 
-[Diagrams](./Diagrams)
-
-[Robustness](./Robustness)
+<ol>
+<li> [For Contributors](./For-Contributors)</li>
+<li> [TODOs](./TODOs) </li>
+</ol>
 
 <!-- ## B.Tech. Project Certificate
-![btp_certificate](https://raw.githubusercontent.com/wiki/Udayraj123/OMRChecker/extras/Progress/2019-04-26/Certificate.png) -->
+![btp_certificate](<a href="https://raw.githubusercontent.com/wiki/Udayraj123/OMRChecker/extras/Progress/2019-04-26/Certificate.png) -->
 <!-- See full project report here -->
