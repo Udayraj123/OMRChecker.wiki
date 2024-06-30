@@ -29,7 +29,7 @@ To understand the structure and usage of the `evaluation.json` file for custom e
 3. Multiple correct weighted answer: covers multiple answers with custom scores
    Useful for partial marking e.g. [['A', 2], ['B', 0.5], ['AB', 2.5]], [['1', 0.5], ['01', 1]], etc
 
-```json
+```js
 {
   "source_type": "local",
   "options": {
@@ -104,7 +104,7 @@ To understand the structure and usage of the `evaluation.json` file for custom e
 - **draw_question_verdicts**: Configuration for drawing question verdicts, specifying colors and symbols for different verdict types.
 - **draw_detected_bubble_texts**: Configuration for drawing detected bubble texts, which is disabled in this example.
 
-```json
+```js
 {
   "outputs_configuration": {
     "should_explain_scoring": true, // Whether to explain question-wise verdicts
