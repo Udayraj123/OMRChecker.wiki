@@ -25,9 +25,9 @@ To understand the structure and usage of the `evaluation.json` file for custom e
 1. Standard answer type: allows single correct answers. They can have multiple characters(multi-marked) as well.
    Useful for any standard response e.g. 'A', '01', '99', 'AB', etc
 2. Multiple correct answer type: covers multiple correct answers
-   Useful for ambiguous/bonus questions e.g. ['A', 'B'], ['1', '01'], ['A', 'B', 'AB'], etc
+   Useful for ambiguous/bonus questions e.g. `['A', 'B'], ['1', '01'], ['A', 'B', 'AB']`, etc
 3. Multiple correct weighted answer: covers multiple answers with custom scores
-   Useful for partial marking e.g. [['A', 2], ['B', 0.5], ['AB', 2.5]], [['1', 0.5], ['01', 1]], etc
+   Useful for partial marking e.g. `[['A', 2], ['B', 0.5], ['AB', 2.5]], [['1', 0.5], ['01', 1]]`, etc
 
 ```js
 {
