@@ -96,6 +96,14 @@ To understand the structure and usage of the `evaluation.json` file for custom e
   },
 ```
 
+### Symbols and Color Notations 
+When `draw_question_verdicts` is enabled, the output images will contain the answer key and corresponding question verdicts. Both the gray and colored images follow a set of notations to show the different types of answers supported. The diagram below(initial draft) explains the possible answer key cases covered in a single picture:
+![evaluation-outputs-export](https://github.com/Udayraj123/OMRChecker/assets/16881051/844895f4-c3ce-47dc-9688-60cd9bc6a3e3)
+
+
+Note: As of now the output notations for keys using `customLabels` are yet to be supported and will not be shown visually, but used in the score calculation directly.
+
+
 ### Outputs Configuration
 
 - **should_explain_scoring**: Indicates whether to print a table explaining question-wise verdicts.
@@ -103,6 +111,7 @@ To understand the structure and usage of the `evaluation.json` file for custom e
 - **draw_answers_summary**: Configuration for drawing the answers summary, including its position and size.
 - **draw_question_verdicts**: Configuration for drawing question verdicts, specifying colors and symbols for different verdict types.
 - **draw_detected_bubble_texts**: Configuration for drawing detected bubble texts, which is disabled in this example.
+
 
 ```js
 {
