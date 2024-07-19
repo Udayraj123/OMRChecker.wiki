@@ -14,6 +14,12 @@ To understand the structure and usage of the `evaluation.json` file for custom e
 - colored outputs with printing score,
 - set-mapping of answer keys
 
+<p align="center">
+	<a href="https://github.com/Udayraj123/OMRChecker/wiki/%5Bv2%5D-About-Evaluation">
+		<img alt="colored_output" width="550" src="./images/colored_output.jpg">
+	</a>
+</p>
+
 ### Source Types and Answer Key Options
 
 - **source_type**: Specifies the type of source data being evaluated, in this case, it's "local". We also support `csv` and `image_and_csv` sources. Please refer to the [samples](https://github.com/Udayraj123/OMRChecker/tree/master/samples/3-answer-key/) folder for more examples.
